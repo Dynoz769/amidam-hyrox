@@ -1,0 +1,16 @@
+# Minimal Supabase CLI config for local development (`supabase start`).
+project_id = "fitsync"
+
+[db]
+major_version = 15
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[auth]
+# FITSYNC does not use Supabase Auth.
+enabled = false
+
+[storage]
+enabled = true
